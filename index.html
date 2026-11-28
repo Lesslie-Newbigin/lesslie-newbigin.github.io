@@ -1,112 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lesslie Newbigin — Cybersecurity Student</title>
-<meta name="description" content="Portfolio of Lesslie Newbigin, incoming B.E. Cybersecurity student — Fortinet NSE 3 & COFPS certified.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b100f">
+  <title>Lesslie Newbigin — Cybersecurity Student &amp; Researcher</title>
+  <meta name="description" content="Lesslie Newbigin is a B.E. CSE (Cybersecurity) undergraduate at CMS College of Engineering and Technology, exploring digital forensics, threat intelligence and responsible security research.">
+  <link rel="canonical" href="https://lesslie-newbigin.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lesslie-newbigin.github.io/">
+  <meta property="og:title" content="Lesslie Newbigin — Cybersecurity Student &amp; Researcher">
+  <meta property="og:description" content="A cybersecurity undergraduate's projects, research interests and initiative, CYTRIXX.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lesslie Newbigin — Cybersecurity Student &amp; Researcher">
+  <meta name="twitter:description" content="Projects, research interests and CYTRIXX by Lesslie Newbigin.">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-<canvas id="netCanvas" class="net-canvas" aria-hidden="true"></canvas>
-<header class="nav" id="nav">
-  <a href="index.html" class="nav__logo"><span class="nav__logo-bracket">&lt;</span>LN<span class="nav__logo-bracket">/&gt;</span></a>
-  <nav class="nav__links" id="navLinks">
-    <a href="index.html" class="nav__link active">Home</a>
-    <a href="about.html" class="nav__link ">About</a>
-    <a href="expertise.html" class="nav__link ">Expertise</a>
-    <a href="certificates.html" class="nav__link ">Certificates</a>
-    <a href="contact.html" class="nav__link ">Contact</a>
-  </nav>
-  <a href="Lesslie_Newbigin_Resume.pdf" class="nav__cta" download><span>Resume</span></a>
-  <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-</header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="index.html?page=home" aria-label="Lesslie Newbigin, home"><span class="wordmark__mark">L<span>N</span></span><span class="wordmark__name">Lesslie Newbigin</span></a>
+    <div class="header-actions">
+      <span class="header-note">CYBERSECURITY · RESEARCH · BUILDING</span>
+      <a class="resume-link" href="Lesslie_Newbigin_Resume.pdf" download>Resume <span aria-hidden="true">↗</span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme"><span class="theme-toggle__icon" aria-hidden="true">◐</span><span class="theme-toggle__text">Light</span></button>
+    </div>
+  </header>
 
-<main>
-  <section class="hero" id="home">
-    <div class="hero__grid"></div>
-    <div class="hero__content">
-      <p class="eyebrow"><span class="status-dot"></span> SYSTEM STATUS: ONLINE</p>
-      <h1 class="hero__name"><span data-split-text>LESSLIE</span><br><span class="hero__name-accent" data-split-text>NEWBIGIN</span></h1>
-      <div class="hero__role"><span class="hero__role-prompt">$</span><span class="hero__role-text" id="typedRole"></span><span class="hero__cursor">_</span></div>
-      <p class="hero__desc">
-        Incoming B.E. Cybersecurity student at CMS College of Engineering &amp; Technology, Coimbatore.
-        Fortinet NSE 3 &amp; COFPS certified — exploring network defense, ethical hacking, and
-        vulnerability assessment through hands-on projects.
-      </p>
-      <div class="hero__actions">
-        <a href="expertise.html" class="btn btn--primary" data-cursor-label="View"><span>View Projects</span>
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a href="contact.html" class="btn btn--ghost" data-cursor-label="Say hi"><span>Get In Touch</span></a>
-      </div>
-
-      <div class="ascii-portrait">
-        <img src="pencil-portrait.png" alt="Pencil-sketch style portrait of Lesslie Newbigin" loading="lazy">
-        <p class="ascii-portrait__label">pencil_portrait.render()</p>
-      </div>
-
-      <div class="hero__console" role="img" aria-label="Security status console">
-        <div class="console__head">
-          <span class="console__dot console__dot--r"></span><span class="console__dot console__dot--y"></span><span class="console__dot console__dot--g"></span>
-          <span class="console__title">console — secure_profile.sh</span>
+  <main id="main">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__line"></span> CYBERSECURITY · RESEARCH · BUILDING</p>
+        <h1 id="hero-title">Curiosity,<br><span>with intent.</span></h1>
+        <p class="hero__intro">I'm <strong>Lesslie Newbigin</strong>, a B.E. CSE (Cybersecurity) undergraduate at CMS College of Engineering and Technology, Coimbatore. I explore how systems fail, how evidence holds up, and how thoughtful security can make technology more resilient.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="index.html?page=projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button--quiet" href="https://www.linkedin.com/in/lesslie-newbigin-511a5b432" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="console__body" id="consoleBody"></div>
-        <div class="console__live" id="consoleLive"></div>
+        <div class="hero__meta">
+          <span><span class="availability-dot"></span> Student · Coimbatore, India</span>
+          <a href="https://github.com/Lesslie-Newbigin" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-    </div>
-    <div class="scroll-cue"><span></span>Scroll</div>
-  </section>
+      <aside class="hero__notes" aria-label="Research interests">
+        <div class="hero__notes-top"><span>FIELD NOTES / CYBERSECURITY</span><span class="hero__notes-mark" aria-hidden="true">LN</span></div>
+        <div class="hero__notes-body"><p class="eyebrow">QUESTIONS IN PROGRESS</p><h2>Look closer.<br>Think critically.</h2></div>
+        <div class="hero__notes-list">
+          <div><span>01</span><span>Digital evidence</span><span>↗</span></div>
+          <div><span>02</span><span>Threat intelligence</span><span>↗</span></div>
+          <div><span>03</span><span>Responsible testing</span><span>↗</span></div>
+          <div><span>04</span><span>AI &amp; security</span><span>↗</span></div>
+        </div>
+        <p class="hero__notes-foot">STUDY · QUESTION · DOCUMENT</p>
+      </aside>
+      <a class="hero__scroll" href="index.html?page=about"><span aria-hidden="true">↗</span> About this work</a>
+    </section>
 
-  <section class="section" id="highlights">
-    <div class="section__head reveal">
-      <p class="eyebrow eyebrow--muted">QUICK LINKS</p>
-      <h2 class="section__title">Explore the Site</h2>
-    </div>
-    <div class="project-grid">
-      <a href="about.html" class="project-card reveal">
-        <div class="project-card__scan"></div>
-        <div class="project-card__top"><span class="project-card__tag">Who I Am</span></div>
-        <h3>About</h3>
-        <p>Background, education timeline, and volunteering work in cyber-awareness programs.</p>
-        <span class="link-arrow">Read more <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-      <a href="expertise.html" class="project-card reveal">
-        <div class="project-card__scan"></div>
-        <div class="project-card__top"><span class="project-card__tag">Skills + Projects</span></div>
-        <h3>Expertise</h3>
-        <p>Tools, frameworks, and hands-on security projects including CheCore and hackathon builds.</p>
-        <span class="link-arrow">Explore <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-      <a href="certificates.html" class="project-card reveal">
-        <div class="project-card__scan"></div>
-        <div class="project-card__top"><span class="project-card__tag">Credentials</span></div>
-        <h3>Certificates</h3>
-        <p>Fortinet NSE 3, COFPS, and 10+ certifications from UNITAR and HP.</p>
-        <span class="link-arrow">View all <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-      <a href="contact.html" class="project-card reveal">
-        <div class="project-card__scan"></div>
-        <div class="project-card__top"><span class="project-card__tag">Say Hello</span></div>
-        <h3>Contact</h3>
-        <p>Email and Instagram — open to connecting with the cybersecurity community.</p>
-        <span class="link-arrow">Get in touch <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-    </div>
-  </section>
-</main>
-<footer class="footer">
-  <p>&copy; <span id="year"></span> Lesslie Newbigin. Built with intent — no frameworks, just code.</p>
-  <div class="footer__social">
-    <a href="https://instagram.com/itzz.lesslie" target="_blank" rel="noopener">Instagram</a>
-    <a href="mailto:lesslie.cysec@gmail.com">Email</a>
-    <a href="#" class="footer__top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
-  </div>
-</footer>
-<script src="script.js"></script>
+    <section class="section-wrap section-block" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><p class="eyebrow">01 / THE PERSON</p><h2 id="about-title">A student of systems<br>and the people behind them.</h2></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>My cybersecurity journey is rooted in a simple question: <em>what makes a system trustworthy?</em> Studying cybersecurity at CMS College of Engineering and Technology gives me a foundation to investigate that question across networks, software and digital evidence.</p>
+          <p>I learn by combining structured study with small, practical experiments: reading traffic, understanding security tools, building with embedded hardware and collaborating on project concepts. I value careful reasoning, clear documentation and responsible, permission-based testing.</p>
+          <p>Alongside technical learning, cyber-awareness volunteering has shown me that security is also about helping people make informed decisions. I want to grow into a practitioner who brings that human perspective to research and defensive work.</p>
+        </div>
+        <aside class="education-card" aria-label="Education">
+          <span class="education-card__label">CURRENTLY STUDYING</span>
+          <span class="education-card__initials" aria-hidden="true">CSE</span><span class="education-card__discipline">CYBERSECURITY</span>
+          <h3>B.E. CSE (Cybersecurity)</h3><p>CMS College of Engineering and Technology</p><p class="education-card__place">Coimbatore, Tamil Nadu, India</p>
+          <div class="education-card__rule"></div>
+          <span class="education-card__label">PRE-UNIVERSITY</span>
+          <p class="education-card__previous">Higher Secondary · Computer Science &amp; Mathematics<br>Model Higher Secondary School, Mulanur</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block section-block--inset" id="focus" aria-labelledby="focus-title">
+      <div class="section-heading section-heading--row">
+        <div><p class="eyebrow">02 / AREAS OF INTEREST</p><h2 id="focus-title">Questions worth investigating.</h2></div>
+        <p class="section-heading__aside">Areas I'm studying and exploring—not claims of professional expertise.</p>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card"><span class="interest-card__number">01</span><div><h3>Digital forensics &amp; incident response</h3><p>Evidence integrity, investigation workflows and the decisions that shape a response.</p></div><span class="interest-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="interest-card"><span class="interest-card__number">02</span><div><h3>Cyber threat intelligence</h3><p>Turning observable signals into context that can inform defensive action.</p></div><span class="interest-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="interest-card"><span class="interest-card__number">03</span><div><h3>Open-source intelligence</h3><p>Responsible collection, verification and interpretation of publicly available information.</p></div><span class="interest-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="interest-card"><span class="interest-card__number">04</span><div><h3>Vulnerability assessment &amp; testing</h3><p>Learning how to identify weaknesses and communicate them in authorized environments.</p></div><span class="interest-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="interest-card"><span class="interest-card__number">05</span><div><h3>AI and cybersecurity</h3><p>Exploring the opportunities and security questions where intelligent systems meet technology.</p></div><span class="interest-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="interest-card"><span class="interest-card__number">06</span><div><h3>Secure programming &amp; research</h3><p>Building a stronger foundation in software, embedded systems and security research.</p></div><span class="interest-card__arrow" aria-hidden="true">↗</span></article>
+      </div>
+      <div class="toolkit">
+        <span class="toolkit__label">TOOLS &amp; FOUNDATIONS</span>
+        <div class="toolkit__items" aria-label="Tools and topics listed in my portfolio and resume">
+          <span>Kali Linux</span><span>Nmap</span><span>Wireshark</span><span>Burp Suite</span><span>Linux</span><span>Windows</span><span>TCP/IP</span><span>DNS</span><span>HTTP</span><span>WPA2 / WPA3</span><span>NIST CSF</span><span>ESP32</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading section-heading--row">
+        <div><p class="eyebrow">03 / SELECTED WORK</p><h2 id="projects-title">Ideas, tested in the making.</h2></div>
+        <p class="section-heading__aside">A mix of active development and clearly labelled project concepts.</p>
+      </div>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All work</button>
+        <button type="button" class="filter-button" data-filter="embedded" aria-pressed="false">Embedded</button>
+        <button type="button" class="filter-button" data-filter="forensics" aria-pressed="false">Forensics</button>
+        <button type="button" class="filter-button" data-filter="concept" aria-pressed="false">Concepts</button>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card project-card--featured" data-category="embedded">
+          <div class="project-card__visual project-card__visual--device" aria-hidden="true"><div class="device-screen"><span class="device-screen__brand">CHECORE</span><span class="device-screen__signal"><i></i><i></i><i></i><i></i></span><span class="device-screen__line"></span><span class="device-screen__line device-screen__line--short"></span><span class="device-screen__footer">ESP32 / RESEARCH PLATFORM</span></div><span class="visual-caption">01 — EMBEDDED SYSTEMS</span></div>
+          <div class="project-card__body"><div class="project-card__meta"><span class="status-label status-label--active"><span></span> Active development</span><span>ESP32 · Open source</span></div><h3>CheCore</h3><p>An ESP32-based cybersecurity research and embedded learning platform. Its documented features include an OLED interface, network information, Wi-Fi discovery and Bluetooth device discovery for educational and authorized lab settings.</p><div class="project-card__stack"><span>C++ / Arduino</span><span>ESP32</span><span>SSD1306 OLED</span></div><a class="text-link" href="https://github.com/Lesslie-Newbigin/CheCore" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card" data-category="concept">
+          <div class="project-card__visual project-card__visual--grid" aria-hidden="true"><span class="visual-caption">02 — SIDP PROJECT</span><span class="visual-mark">02<span>/</span>05</span><div class="diagram diagram--perimeter"><i></i><i></i><i></i><b></b></div></div>
+          <div class="project-card__body"><div class="project-card__meta"><span class="status-label">Design concept</span><span>Team lead</span></div><h3>Smart Border Security System</h3><p>Laser-based virtual-fencing concept for intrusion detection, with proposed sensor integration and automated alerts. I led a team of four or more contributors through coordination and delivery.</p><div class="project-card__stack"><span>Perimeter security</span><span>Detection concept</span></div></div>
+        </article>
+        <article class="project-card" data-category="forensics concept">
+          <div class="project-card__visual project-card__visual--grid" aria-hidden="true"><span class="visual-caption">03 — KAAVAL HACKATHON</span><span class="visual-mark">03<span>/</span>05</span><div class="evidence-mark"><span>HASH</span><span>VERIFY</span><span>CHAIN OF CUSTODY</span></div></div>
+          <div class="project-card__body"><div class="project-card__meta"><span class="status-label">Hackathon concept</span><span>Digital forensics</span></div><h3>Tamper-Free Evidence System</h3><p>A concept for digital evidence integrity using hashing and verification, with secure storage and chain-of-custody considerations.</p><div class="project-card__stack"><span>Evidence integrity</span><span>Hash verification</span></div></div>
+        </article>
+        <article class="project-card" data-category="concept">
+          <div class="project-card__visual project-card__visual--grid" aria-hidden="true"><span class="visual-caption">04 — KAAVAL HACKATHON</span><span class="visual-mark">04<span>/</span>05</span><div class="identity-mark"><span>PHYSICAL</span><i></i><span>DIGITAL</span></div></div>
+          <div class="project-card__body"><div class="project-card__meta"><span class="status-label">Hackathon concept</span><span>Identity systems</span></div><h3>Digital Twin for Missing Person Identification</h3><p>A proposed digital-twin approach to matching physical and digital identity data, with a focus on data modelling for investigations.</p><div class="project-card__stack"><span>Identity data</span><span>Digital modelling</span></div></div>
+        </article>
+        <article class="project-card" data-category="concept">
+          <div class="project-card__visual project-card__visual--grid" aria-hidden="true"><span class="visual-caption">05 — KAAVAL HACKATHON</span><span class="visual-mark">05<span>/</span>05</span><div class="traffic-mark"><span>VISION</span><span>·</span><span>TRAFFIC</span><span>·</span><span>ANALYSIS</span></div></div>
+          <div class="project-card__body"><div class="project-card__meta"><span class="status-label">Hackathon concept</span><span>Computer vision</span></div><h3>AI-Based Traffic Monitoring System</h3><p>A proposed computer-vision workflow for vehicle tracking, signal-violation detection and congestion analysis.</p><div class="project-card__stack"><span>AI concept</span><span>Computer vision</span></div></div>
+        </article>
+      </div>
+      <p class="project-note">Hackathon and SIDP entries are presented as concepts from my existing portfolio and resume; no public code or demo link is currently listed for them.</p>
+    </section>
+
+    <section class="section-wrap section-block section-block--inset" id="credentials" aria-labelledby="credentials-title">
+      <div class="section-heading"><p class="eyebrow">04 / LEARNING &amp; CONTRIBUTION</p><h2 id="credentials-title">Foundations in progress.</h2><p class="section-heading__aside">Credentials and activities recorded in my existing portfolio and resume.</p></div>
+      <div class="credentials-layout">
+        <div class="credential-list" aria-label="Certifications and training">
+          <article class="credential-row"><span class="credential-row__symbol">FCA</span><div><h3>Fortinet NSE 3 (FCA)</h3><p>Fortinet · Completed</p></div><span class="credential-row__type">Certification</span></article>
+          <article class="credential-row"><span class="credential-row__symbol">CFP</span><div><h3>Certified Online Fraud Prevention Specialist</h3><p>COFPS · Completed</p></div><span class="credential-row__type">Certification</span></article>
+          <article class="credential-row"><span class="credential-row__symbol">LLM</span><div><h3>Certified LLM Security Professional</h3><p>Completed</p></div><span class="credential-row__type">Certification</span></article>
+          <article class="credential-row"><span class="credential-row__symbol">EH</span><div><h3>Ethical Hacking Masterclass</h3><p>Cydenium · April 2026</p></div><span class="credential-row__type">Training</span></article>
+          <article class="credential-row"><span class="credential-row__symbol">AI</span><div><h3>Cybersecurity &amp; AI programs</h3><p>UNITAR and HP training, including Lean Six Sigma AI Yellow Belt</p></div><span class="credential-row__type">Training</span></article>
+          <article class="credential-row credential-row--learning"><span class="credential-row__symbol">↗</span><div><h3>Further learning</h3><p>CEH preparation and Amateur Radio (HAM) Restricted Grade license are listed as in progress in my portfolio.</p></div><span class="credential-row__type">In progress</span></article>
+        </div>
+        <aside class="contribution-card">
+          <p class="eyebrow">BEYOND THE CLASSROOM</p><h3>Security is shared work.</h3>
+          <p>My resume records cybercrime-awareness volunteering with the National Cyber Crime Reporting Portal. I also served as a volunteer at the Tiruppur Cyber Crime Police Station.</p>
+          <p>I have also worked on a SIDP design concept as team lead and developed concepts for the Kaaval Hackathon. These are participation and project experiences—not awards or professional roles.</p>
+          <p>My previous portfolio also records community membership with null Kochi, a chapter of null — The Open Security Community.</p>
+          <div class="contribution-card__footer"><span>Awareness</span><span>Collaboration</span><span>Learning</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block research-block" id="research" aria-labelledby="research-title">
+      <div class="research-block__intro"><p class="eyebrow">05 / RESEARCH &amp; LEARNING</p><h2 id="research-title">Follow the question.<br><span>Document the learning.</span></h2></div>
+      <div class="research-block__body"><p>My interests span digital forensics, threat intelligence, OSINT, vulnerability assessment, AI security, secure programming and security research. I approach them as areas to study: read carefully, test responsibly in authorized environments, and keep conclusions grounded in evidence.</p><p>My current hands-on foundation includes network and web security tools, operating systems, core networking topics and the NIST Cybersecurity Framework. CheCore is one place where I connect embedded development with security learning.</p><a class="text-link" href="https://github.com/Lesslie-Newbigin" target="_blank" rel="noopener noreferrer">Explore my public work on GitHub <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="section-wrap cytrixx" id="cytrixx" aria-labelledby="cytrixx-title">
+      <div class="cytrixx__index">INITIATIVE / 01</div>
+      <div class="cytrixx__content"><p class="eyebrow">A PERSONAL TECHNOLOGY INITIATIVE</p><h2 id="cytrixx-title">CYTRIXX<span class="cytrixx__period">.</span></h2><p class="cytrixx__descriptor">Cybersecurity Research <span>·</span> AI <span>·</span> Technology</p><p class="cytrixx__tagline">Secure <i>·</i> Learn <i>·</i> Innovate</p></div>
+      <div class="cytrixx__seal" aria-label="Founded by Lesslie Newbigin"><span>FOUNDER</span><strong>LN</strong><span>LESSLIE NEWBIGIN</span></div>
+      <p class="cytrixx__note">CYTRIXX is my personal initiative for exploring and sharing work across cybersecurity, AI and technology.</p>
+    </section>
+
+    <section class="section-wrap section-block contact-block" id="contact" aria-labelledby="contact-title">
+      <div class="contact-block__heading"><p class="eyebrow">06 / GET IN TOUCH</p><h2 id="contact-title">Good work starts<br>with a conversation.</h2><p>For research, learning and collaboration conversations, reach out through the channels below.</p></div>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:lessliehkrl@gmail.com"><span class="contact-link__label">EMAIL</span><span class="contact-link__value">lessliehkrl@gmail.com</span><span class="contact-link__arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-link" href="https://github.com/Lesslie-Newbigin" target="_blank" rel="noopener noreferrer"><span class="contact-link__label">GITHUB</span><span class="contact-link__value">Lesslie-Newbigin</span><span class="contact-link__arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-link" href="https://www.linkedin.com/in/lesslie-newbigin-511a5b432" target="_blank" rel="noopener noreferrer"><span class="contact-link__label">LINKEDIN</span><span class="contact-link__value">Connect professionally</span><span class="contact-link__arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-link" href="https://instagram.com/lesslie.newbigin_" target="_blank" rel="noopener noreferrer"><span class="contact-link__label">INSTAGRAM</span><span class="contact-link__value">@lesslie.newbigin_</span><span class="contact-link__arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="wordmark wordmark--footer" href="index.html?page=home"><span class="wordmark__mark">L<span>N</span></span><span class="wordmark__name">Lesslie Newbigin</span></a>
+    <p>Student researcher. Building with care.</p><a href="index.html?page=home" class="back-to-top">Return home ↗</a>
+    <span class="site-footer__copyright">© <span id="year"></span> Lesslie Newbigin</span>
+  </footer>
+  <nav class="floating-nav" aria-label="Portfolio pages">
+    <a href="index.html?page=home" data-page-link="home"><span class="floating-nav__icon">01</span><span class="floating-nav__label">Home</span></a>
+    <a href="index.html?page=about" data-page-link="about"><span class="floating-nav__icon">02</span><span class="floating-nav__label">About</span></a>
+    <a href="index.html?page=focus" data-page-link="focus"><span class="floating-nav__icon">03</span><span class="floating-nav__label">Focus</span></a>
+    <a href="index.html?page=projects" data-page-link="projects"><span class="floating-nav__icon">04</span><span class="floating-nav__label">Projects</span></a>
+    <a href="index.html?page=credentials" data-page-link="credentials"><span class="floating-nav__icon">05</span><span class="floating-nav__label">Credentials</span></a>
+    <a href="index.html?page=research" data-page-link="research"><span class="floating-nav__icon">06</span><span class="floating-nav__label">Research</span></a>
+    <a href="index.html?page=cytrixx" data-page-link="cytrixx"><span class="floating-nav__icon">07</span><span class="floating-nav__label">CYTRIXX</span></a>
+    <a href="index.html?page=contact" data-page-link="contact"><span class="floating-nav__icon">08</span><span class="floating-nav__label">Contact</span></a>
+  </nav>
+  <script src="portfolio.js" defer></script>
 </body>
 </html>
