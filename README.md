@@ -1,47 +1,21 @@
-# Lesslie Newbigin — Portfolio Website (Cinematic Edition)
+# Lesslie Newbigin — Cybersecurity Portfolio
 
-All files flat — no folders. Upload everything at once, same as before.
+A responsive portfolio built with semantic HTML, CSS and vanilla JavaScript. Its floating, rounded page dock switches between focused views without anchor-scrolling. No build step, backend, third-party runtime, or package installation is required.
 
-## How to publish (GitHub Pages)
+## GitHub Pages deployment
 
-1. Repo name must be **exactly**: `lesslie-newbigin.github.io`
-2. Unzip this file, select every file inside (Ctrl+A), drag them all into
-   **Add file → Upload files** on your repo page → **Commit changes**
-3. **Settings → Pages** → Source: `main` branch, `/ (root)` folder → **Save**
-4. Live in 1–2 minutes at `https://lesslie-newbigin.github.io`
+1. Keep this repository named `lesslie-newbigin.github.io`.
+2. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and the `/ (root)` folder, then save.
+3. GitHub Pages serves `index.html` from the repository root at `https://lesslie-newbigin.github.io/`.
 
-## What's new in this version
+The site uses root-relative page assets and query-based views, so it works from the user-site root without a project subpath. Each dock item navigates to a focused view; previous About, Expertise, Certificates and Contact URLs redirect to their matching view.
 
-- Custom eased smooth-scroll (no external library) — glides instead of
-  jumping, falls back to normal scroll on touch and reduced-motion.
-- Split-text hero animation — name animates in letter-by-letter, accessible
-  label preserved for screen readers.
-- Scroll progress bar across the top of every page.
-- Blur-to-focus section reveals instead of flat opacity fades.
-- Context-aware cursor labels on the main hero buttons.
+## Content and assets
 
-## Still true from before
+- `index.html` contains the portfolio views and search/social metadata.
+- `portfolio.css` and `portfolio.js` provide the responsive palette, floating navigation, theme switch and project filters.
+- `Lesslie_Newbigin_Resume.pdf` remains available to download.
+- `favicon.svg` is the lightweight monogram icon; `404.html` is the Pages not-found view.
+- CheCore links to its public repository. Other projects are presented as concepts described in the existing resume and portfolio; no repository or demo URLs are implied.
 
-- Bright black & white palette
-- Real pencil-sketch portrait (not a live photo)
-- null Kochi community membership on the About timeline
-- Genuinely live local clock in the homepage console
-- No phone number on the public contact page by default
-
-## What I still won't fake
-
-Blog, video previews, PWA/offline mode, and Lighthouse score guarantees are
-left out — no content to back them, or no way to honestly verify them
-without live tools.
-
-## Files in this zip
-
-index.html, about.html, expertise.html, certificates.html, contact.html,
-404.html, style.css, script.js, pencil-portrait.png,
-Lesslie_Newbigin_Resume.pdf, favicon.svg
-
-## Before publishing
-
-- [ ] Replace placeholder project GitHub/demo links in expertise.html
-- [ ] Confirm resume PDF is current
-- [ ] Parent/guardian final read-through, since this goes fully public
+The site has no dependency installation or build command. Validate the static files locally with a static file server and deploy from the root as described above.
